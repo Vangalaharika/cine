@@ -1,0 +1,55 @@
+<body>
+  <header>
+    <h1>🎬 CineBuzz</h1>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search movies..." />
+      <button id="searchBtn">Search</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Loading spinner -->
+    <div id="loadingSpinner" style="display:none; text-align:center; margin:20px;">
+      <p>Loading...</p>
+    </div>
+
+    <!-- Movie results -->
+    <section id="movieResults" class="movies-container"></section>
+  </main>
+
+  <!-- Movie Details Modal -->
+  <div id="modalWrap" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <img id="modalPoster" src="" alt="Poster" />
+      <h2 id="modalTitle"></h2>
+      <p><strong>Year:</strong> <span id="modalYear"></span></p>
+      <p><strong>Runtime:</strong> <span id="modalRuntime"></span></p>
+      <p><strong>Genres:</strong> <span id="modalGenres"></span></p>
+      <p id="modalPlot"></p>
+
+      <div class="rating-section">
+        <h3>Your Rating:</h3>
+        <div id="ratingStars" class="stars">
+          <span data-value="1">&#9733;</span>
+          <span data-value="2">&#9733;</span>
+          <span data-value="3">&#9733;</span>
+          <span data-value="4">&#9733;</span>
+          <span data-value="5">&#9733;</span>
+        </div>
+      </div>
+
+      <div class="review-section">
+        <h3>Your Review:</h3>
+        <textarea id="reviewText" placeholder="Write your review..."></textarea>
+        <button id="saveReview">Save Review</button>
+        <button id="clearReviews">Clear Reviews</button>
+        <div id="reviewsList"></div>
+      </div>
+    </div>
+  </div>
+</body>
+<!-- Link to JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
